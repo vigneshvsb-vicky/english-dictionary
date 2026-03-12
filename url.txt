@@ -1,0 +1,6 @@
+http://localhost:3000
+
+
+
+cd /d "d:\english dictionary"
+node server.js

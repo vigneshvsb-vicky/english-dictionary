@@ -1,0 +1,9 @@
+{
+  "name": "english-dictionary",
+  "version": "1.0.0",
+  "description": "A simple English dictionary website with frontend and backend",
+  "main": "server.js",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
